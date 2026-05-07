@@ -1,0 +1,133 @@
+/* Style général de la page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* En-tête */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Barre de navigation */
+nav {
+    background-color: #555;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Titres */
+h1, h2, h3 {
+    color: #333;
+}
+
+/* Tableaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #333;
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+td {
+    text-align: center;
+    padding: 8px;
+}
+
+
+/* Images */
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Vidéos */
+video {
+    display: block;
+    margin: 10px auto;
+}
+
+/* Pied de page */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Listes */
+ul, ol {
+    margin-left: 20px;
+}
+
+/* Effet au survol des sections */
+section:hover {
+    background-color: #f0f8ff;
+}
+
+/*Access rapide >>*/
+.ar {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px;
+}
+
+.ar a {
+    width: 5%;
+}
+
+.ar img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.ar img:hover {
+    transform: scale(1.1);
+    background-color: #90f1f1;
+}
